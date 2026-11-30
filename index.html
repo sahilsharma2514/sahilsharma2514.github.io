@@ -8,6 +8,24 @@
       content="Sahil Sharma is a Senior Frontend Developer with 10+ years of experience building fast, responsive and user-focused web experiences."
     />
     <title>Sahil Sharma | Senior Frontend Developer</title>
+    <link rel="icon" href="assets/images/profile.jpeg" type="image/jpeg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sahilsharma2514.github.io/" />
+    <meta property="og:title" content="Sahil Sharma | Senior Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Portfolio of Sahil Sharma, Senior Frontend Developer specializing in modern web experiences."
+    />
+    <meta
+      property="og:image"
+      content="https://sahilsharma2514.github.io/assets/images/profile.jpeg"
+    />
+    <meta property="og:image:alt" content="Sahil Sharma" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://sahilsharma2514.github.io/assets/images/profile.jpeg"
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -15,6 +33,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/main.js" defer></script>
   </head>
   <body>
     <div class="page-glow page-glow--top"></div>
@@ -59,14 +78,26 @@
             <a class="button button--ghost" href="#experience">View my experience</a>
           </div>
 
+          <div class="hero-platforms" aria-label="Platform specialties">
+            <p>Platform specialties</p>
+            <div class="hero-platform-list">
+              <span>Webflow Developer</span>
+              <span>Framer Expert</span>
+              <span>Bubble.io</span>
+              <span>Kajabi Builder</span>
+              <span>Pagely</span>
+              <span>Shopify Builder</span>
+            </div>
+          </div>
+
           <div class="hero-stats" aria-label="Career highlights">
             <div>
               <strong>10+</strong>
               <span>Years of experience</span>
             </div>
             <div>
-              <strong>5+</strong>
-              <span>Core platforms</span>
+              <strong>10+</strong>
+              <span>Platforms &amp; tools</span>
             </div>
             <div>
               <strong>3</strong>
@@ -76,26 +107,12 @@
         </div>
 
         <div class="hero-visual" aria-label="Frontend developer profile">
-          <div class="code-card code-card--back">
-            <span class="code-dot code-dot--pink"></span>
-            <span class="code-dot code-dot--yellow"></span>
-            <span class="code-dot code-dot--green"></span>
-          </div>
-          <div class="code-card code-card--front">
-            <div class="code-card-header">
-              <div class="window-dots">
-                <span></span><span></span><span></span>
-              </div>
-              <span>portfolio.tsx</span>
+          <div class="profile-frame">
+            <div class="profile-placeholder" aria-hidden="true">
+              <span>SS</span>
+              <small>Senior Frontend Developer</small>
             </div>
-            <div class="code-content" aria-hidden="true">
-              <div><span class="line-number">1</span><code><b>const</b> developer = {</code></div>
-              <div><span class="line-number">2</span><code>&nbsp;&nbsp;name: <em>"Sahil Sharma"</em>,</code></div>
-              <div><span class="line-number">3</span><code>&nbsp;&nbsp;role: <em>"Frontend"</em>,</code></div>
-              <div><span class="line-number">4</span><code>&nbsp;&nbsp;passion: <em>"Great UX"</em>,</code></div>
-              <div><span class="line-number">5</span><code>&nbsp;&nbsp;experience: <em>10+</em></code></div>
-              <div><span class="line-number">6</span><code>};</code></div>
-            </div>
+            <img src="assets/images/profile.jpeg" alt="Sahil Sharma" class="profile-photo" />
             <div class="status-pill">
               <span class="status-dot"></span>
               Open to work
@@ -132,7 +149,9 @@
 
         <div class="skill-grid">
           <article class="skill-card skill-card--accent">
-            <div class="skill-icon">&lt;/&gt;</div>
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg>
+            </div>
             <h3>Frontend Development</h3>
             <p>Modern, component-driven interfaces with accessible markup and reliable interactivity.</p>
             <div class="tag-list">
@@ -142,8 +161,8 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--grid">
-              <i></i><i></i><i></i><i></i>
+            <div class="skill-icon skill-icon--grid" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             </div>
             <h3>UI &amp; CSS Architecture</h3>
             <p>Scalable, maintainable interfaces built for every screen.</p>
@@ -154,17 +173,23 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--shop">S</div>
+            <div class="skill-icon skill-icon--shop" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8zM8 8V6a4 4 0 018 0v2"/></svg>
+            </div>
             <h3>CMS &amp; Commerce</h3>
             <p>Flexible, conversion-ready platforms tailored to business needs.</p>
             <div class="tag-list">
               <span>WordPress</span><span>Custom ACF</span><span>Shopify</span>
-              <span>Liquid</span><span>HubSpot</span><span>Wix</span><span>Kajabi</span>
+              <span>Shopify Builder</span><span>Liquid</span><span>HubSpot</span>
+              <span>Wix</span><span>Kajabi Builder</span><span>Pagely</span>
+              <span>Webflow</span><span>Framer</span><span>Bubble.io</span>
             </div>
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--tool">✦</div>
+            <div class="skill-icon skill-icon--tool" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2L12 3z"/></svg>
+            </div>
             <h3>Marketing &amp; Tools</h3>
             <p>Landing pages, sales funnels and polished email experiences.</p>
             <div class="tag-list">
@@ -174,7 +199,9 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--tool">DEV</div>
+            <div class="skill-icon skill-icon--tool" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18M7 6h.01M10 6h.01M8 12l-2 2 2 2M12 16l2-4"/></svg>
+            </div>
             <h3>Development Tools</h3>
             <p>Efficient workflows for building, reviewing and shipping digital work.</p>
             <div class="tag-list">
@@ -184,7 +211,9 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--grid">XD</div>
+            <div class="skill-icon skill-icon--grid" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 3h14v18H5zM9 7h6M9 11h6M9 15h3"/></svg>
+            </div>
             <h3>Design &amp; Creative</h3>
             <p>Translating visual concepts and wireframes into polished implementations.</p>
             <div class="tag-list">
@@ -193,7 +222,9 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--shop">UX</div>
+            <div class="skill-icon skill-icon--shop" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v5M20 12h-5M12 20v-5M4 12h5"/></svg>
+            </div>
             <h3>Web Quality</h3>
             <p>Building fast, consistent and accessible experiences across browsers and devices.</p>
             <div class="tag-list">
@@ -203,7 +234,9 @@
           </article>
 
           <article class="skill-card">
-            <div class="skill-icon skill-icon--tool">OS</div>
+            <div class="skill-icon skill-icon--tool" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
             <h3>Platforms &amp; Systems</h3>
             <p>Comfortable development environments across major desktop operating systems.</p>
             <div class="tag-list">
@@ -378,6 +411,5 @@
       <p>© <span id="year"></span> Sahil Sharma. Built with care.</p>
     </footer>
 
-    <script src="assets/js/main.js"></script>
   </body>
 </html>

@@ -14,3 +14,33 @@ mainNav?.querySelectorAll("a").forEach((link) => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+document.querySelectorAll(".profile-photo").forEach((photo) => {
+  photo.addEventListener("error", () => {
+    photo.style.display = "none";
+  });
+});
+
+const revealItems = document.querySelectorAll(
+  ".hero-copy, .hero-visual, .section-heading, .skill-card, .project-card, .timeline-item, .contact-card"
+);
+
+revealItems.forEach((item) => item.classList.add("reveal"));
+
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("reveal--visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  revealItems.forEach((item) => revealObserver.observe(item));
+} else {
+  revealItems.forEach((item) => item.classList.add("reveal--visible"));
+}
